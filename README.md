@@ -1,5 +1,5 @@
 # ⚡ ApplianceCare 24x7 - Doorstep Home Appliance Repair Website
-> High-performance, SEO-optimized, and conversion-focused landing page for doorstep home appliance repairs across Chandigarh, Mohali, Kharar, Panchkula & Zirakpur.
+> High-performance, SEO-optimized, and conversion-focused landing page for doorstep home appliance repairs across Chandigarh, Mohali, Kharar, New Chandigarh, Kurali, Morinda, Panchkula & Zirakpur.
 
 ---
 
@@ -8,7 +8,7 @@
 
 - **Primary Contact Number**: `+91 78886 99566`
 - **WhatsApp Inquiry Helpline**: `+91 78886 99566`
-- **Tricity Coverage**: Chandigarh, Mohali, Kharar, Panchkula, Zirakpur
+- **Coverage Areas**: Chandigarh, Mohali, Kharar, New Chandigarh, Kurali, Morinda, Panchkula, Zirakpur
 - **Response Guarantee**: Doorstep technician arrival within 45–60 minutes
 - **Warranty**: Up to 90 days warranty with 100% genuine OEM spare parts
 
