@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 274 368" width="274" height="368">
+  <defs>
+    <linearGradient id="roBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#081D3A"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+  </defs>
+  <rect width="274" height="368" fill="url(#roBg)" rx="16"/>
+  <!-- RO Purifier Body -->
+  <rect x="62" y="55" width="150" height="195" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
+  <!-- Clear water tank lower half -->
+  <rect x="74" y="145" width="126" height="90" rx="8" fill="#e0f2fe"/>
+  <path d="M 74 195 Q 105 185 137 195 T 200 195 L 200 235 L 74 235 Z" fill="#0284c7"/>
+  <!-- Tap -->
+  <rect x="131" y="225" width="12" height="18" fill="#64748b" rx="2"/>
+  <circle cx="137" cy="255" r="4" fill="#38bdf8"/>
+  <!-- Filter Cylinders inside upper -->
+  <rect x="76" y="70" width="34" height="60" rx="6" fill="#0284c7"/>
+  <rect x="120" y="70" width="34" height="60" rx="6" fill="#0369a1"/>
+  <rect x="164" y="70" width="34" height="60" rx="6" fill="#0284c7"/>
+  <!-- Badge -->
+  <rect x="47" y="295" width="180" height="42" rx="21" fill="#F6E303"/>
+  <text x="137" y="322" font-family="'Work Sans', sans-serif" font-size="15" font-weight="900" fill="#081D3A" text-anchor="middle">RO PURIFIER CARE</text>
+</svg>
