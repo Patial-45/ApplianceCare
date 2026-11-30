@@ -159,4 +159,34 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+  // 6. "Schedule a Service" Direct Form Scroll & Focus
+  document.querySelectorAll('a[href="#bookingCard"]:not([data-service])').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+
+      // Close mobile drawer if open
+      if (mobileDrawer && mobileDrawer.classList.contains('active')) {
+        mobileDrawer.classList.remove('active');
+        if (menuToggle) {
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.innerHTML = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>';
+        }
+      }
+
+      const bookingCard = document.getElementById('bookingCard');
+      if (bookingCard) {
+        bookingCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        bookingCard.style.boxShadow = '0 0 0 3px #F6E303, 0 20px 45px rgba(0,0,0,0.3)';
+        setTimeout(() => {
+          bookingCard.style.boxShadow = '';
+        }, 1800);
+      }
+
+      const nameInput = document.getElementById('custName');
+      if (nameInput) {
+        setTimeout(() => nameInput.focus(), 550);
+      }
+    });
+  });
 });
