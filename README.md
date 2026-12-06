@@ -1,105 +1,128 @@
-# ⚡ ApplianceCare 24x7 - Doorstep Home Appliance Repair Website
-> High-performance, SEO-optimized, and conversion-focused landing page for doorstep home appliance repairs across Chandigarh, Mohali, Kharar, New Chandigarh, Kurali, Morinda, Panchkula & Zirakpur.
+# ApplianceCare 24x7 — Doorstep Home Appliance Repair (Tricity)
+
+[![Live Website](https://img.shields.io/badge/Live%20Site-patial--45.github.io%2FApplianceCare-081D3A?style=for-the-badge&logo=githubpages&logoColor=F6E303)](https://patial-45.github.io/ApplianceCare/)
+[![Stack](https://img.shields.io/badge/Stack-HTML5%20%7C%20CSS3%20%7C%20Vanilla%20ES6%2B-F6E303?style=for-the-badge&labelColor=081D3A)](https://patial-45.github.io/ApplianceCare/)
+[![Build](https://img.shields.io/badge/Build-Zero%20Dependencies-15803D?style=for-the-badge)](https://patial-45.github.io/ApplianceCare/)
+[![Security](https://img.shields.io/badge/CSP-Hardened-081D3A?style=for-the-badge)](https://patial-45.github.io/ApplianceCare/)
+
+> **Live Website:** [https://patial-45.github.io/ApplianceCare/](https://patial-45.github.io/ApplianceCare/) *(also linked in the repository About sidebar for one-click access)*
+
+High-performance, conversion-focused, static web platform for **ApplianceCare 24x7** — doorstep home appliance diagnostics and repair across **Chandigarh, Mohali, Kharar, New Chandigarh, Kurali, Morinda, Panchkula, and Zirakpur**. Engineered in 2026 with zero runtime frameworks, WebP photography, inlined brand SVGs, strict Content Security Policy hardening, and instant WhatsApp + direct-dial conversion flows.
 
 ---
 
-## 📌 Project Overview
-**ApplianceCare 24x7** is a fast, lightweight, and responsive web platform engineered for high Google local search visibility and instant customer inquiries via direct calling and WhatsApp automation.
+## Website Snapshots
 
-- **Primary Contact Number**: `+91 78886 99566`
-- **WhatsApp Inquiry Helpline**: `+91 78886 99566`
-- **Coverage Areas**: Chandigarh, Mohali, Kharar, New Chandigarh, Kurali, Morinda, Panchkula, Zirakpur
-- **Response Guarantee**: Doorstep technician arrival within 45–60 minutes
-- **Warranty**: Up to 90 days warranty with 100% genuine OEM spare parts
+| Hero & Appointment Booking (`#hero`) | 9 Appliance Repair Categories (`#services`) |
+| :---: | :---: |
+| ![ApplianceCare 24x7 Hero and Booking Form](docs/screenshots/hero-desktop.webp) | ![ApplianceCare 24x7 Nine Repair Services](docs/screenshots/services-desktop.webp) |
+| **Hero CTA bar (`Schedule a Service`, `Call a Technician`, `WhatsApp`) & appointment card** | **WebP service cards for Washing Machine, Fridge, Microwave, AC, TV, Chimney, Geyser, RO & Vacuum** |
 
----
-
-## 🛠️ Supported Appliances & Services (All 9 Categories)
-1. **Washing Machine Repair**: Front load, top load, and semi-automatic drum, drain, motor & noise troubleshooting.
-2. **Fridge Repair**: Single door, double door, side-by-side cooling issues, compressor repair & gas refill.
-3. **Microwave Repair**: Convection, grill & solo heating issues, magnetron & touch keypad replacement.
-4. **AC Repair & Servicing**: Split & window AC jet servicing, cooling gas leak detection & PCB circuit repair.
-5. **LED / LCD TV Repair**: Backlight strip replacement, dark display repair & motherboard fix for 4K/Smart TVs.
-6. **Kitchen Chimney Repair**: Deep degreasing, baffle filter cleaning & heavy-duty motor servicing.
-7. **Geyser / Water Heater Repair**: Heating element burnt repair, tank leakage & thermostat safety reset.
-8. **RO Water Purifier Repair**: Membrane filter replacement, TDS level balancing & booster pump servicing.
-9. **Vacuum Cleaner Repair**: Suction power restoration, carbon brush servicing & HEPA filter cleanup.
+| Certified Multi-Brand Work & 27 Brands (`#brands`) | Tricity Coverage Map & Hubs (`#coverage`) |
+| :---: | :---: |
+| ![Certified Multi-Brand Repair and 27 Brand Logos](docs/screenshots/certified-brands-desktop.webp) | ![Tricity Service Coverage Map across 8 Locations](docs/screenshots/coverage-map-desktop.webp) |
+| **4-pillar quality strip & 27 inlined SVG brand marks (including Sony & Voltas Beko)** | **8 Tricity city/sector hubs with custom coverage map & direct CTAs** |
 
 ---
 
-## 📁 Repository Directory Structure
+## Tech Stack (2026 Static-First Architecture)
+
+| Layer | Implementation Details |
+| :--- | :--- |
+| **Markup & Accessibility** | Semantic HTML5 ([`index.html`](index.html), [`privacy.html`](privacy.html)), skip-to-content link, `aria-expanded` drawer & FAQ controls, `role="img"` + `aria-label` on all 27 inline brand SVGs, responsive mobile sticky call/WhatsApp bar |
+| **Styling & Design System** | Vanilla CSS3 ([`css/styles.css`](css/styles.css)) — CSS custom properties (`#081D3A` Deep Navy, `#F6E303` Electric Yellow, `#15803D` WCAG AA WhatsApp Green), CSS Grid/Flexbox, `@media (hover: hover)` interaction guards, and `prefers-reduced-motion` support |
+| **Typography** | Preconnected Google Fonts (`Work Sans` `700;800;900` headings + `Urbanist` `400;500;600;700` body, trimmed non-italic weights) |
+| **Client JavaScript** | Vanilla ES6+ ([`js/main.js`](js/main.js)) with zero third-party JS libraries — mobile drawer state, FAQ accordions, Indian mobile number validation (`/^[6-9]\d{9}$/`), DOM-safe toast feedback (`textContent`), and synchronous `window.open(..., 'noopener,noreferrer')` WhatsApp booking dispatch |
+| **Performance Optimization** | Critical hero image preload (`assets/hero-bg.webp`, `fetchpriority="high"`), all service/about/map photos converted to WebP with explicit dimensions & `decoding="async"`, and 27 brand SVGs inlined directly inside `#brands` (0 extra HTTP logo requests) |
+| **Security & Privacy** | Meta Content Security Policy (`default-src 'self'`, `script-src 'self'`, `connect-src 'none'`, `form-action 'self' https://api.whatsapp.com`), `referrer="strict-origin-when-cross-origin"`, zero inline `<script>`/`style=`, zero tracking cookies, dedicated [`privacy.html`](privacy.html) |
+| **SEO & Rich Results** | `Schema.org` JSON-LD (`LocalBusiness` / `HomeAndConstructionBusiness` + `FAQPage`), Open Graph tags, local Geo meta tags (`IN-CH`), [`robots.txt`](robots.txt), and [`sitemap.xml`](sitemap.xml) |
+| **Hosting & CI/CD** | Static deployment on **GitHub Pages** directly from `main` branch root (`/`) |
+
+---
+
+## Services, Brands & Service Coverage
+
+### 9 Core Repair Categories
+1. **Washing Machine Repair** — Front-load, top-load, semi-automatic drum, inlet valve, motor & spin fixes
+2. **Fridge Repair** — Single/double-door & side-by-side cooling loss, compressor & thermostat repair, gas refill
+3. **Microwave Oven Repair** — Convection/grill/solo heating faults, magnetron, HV diode & touch panel repair
+4. **AC Repair & Gas Refill** — Split/window jet servicing, nitrogen leak test & refrigerant refill, inverter PCB faults
+5. **LED / LCD TV Repair** — Backlight strips, power/mainboard IC servicing for Smart, Android & 4K UHD TVs
+6. **Kitchen Chimney Repair** — Deep filter degreasing, suction motor servicing & touch/push control fixes
+7. **Geyser / Water Heater Repair** — Heating element, thermostat cut-out, tank leakage & gas geyser repair
+8. **RO Water Purifier Repair** — Sediment/carbon/RO membrane filter change, booster pump & TDS balancing
+9. **Vacuum Cleaner Repair** — Suction restoration, carbon brush service, motor cooling & HEPA filter service
+
+### Certified Workmanship Pillars (`#brands`)
+- **Certified Workmanship** — Background-verified, multi-brand trained technicians
+- **100% Genuine OEM Spares** — Sealed factory-compatible parts & inverter PCBs
+- **Up to 90-Day Warranty** — Service invoice & parts guarantee on repairs
+- **Upfront Diagnostic Estimate** — Transparent inspection quote before work begins
+
+### 27 Supported Brands
+`LG` · `Samsung` · `Whirlpool` · `Bosch` · `IFB` · `Godrej` · `Haier` · `Panasonic` · `Electrolux` · `Kelvinator` · `Sony` · `Voltas Beko` · `Daikin` · `Blue Star` · `Hitachi` · `Faber` · `Glen` · `Elica` · `Hindware` · `Kent RO` · `Aquaguard` · `Havells` · `Crompton` · `Bajaj` · `AO Smith` · `Dyson` · `Philips`
+
+### Tricity Coverage Areas
+`Chandigarh` · `Mohali` · `Kharar` · `New Chandigarh` · `Kurali` · `Morinda` · `Panchkula` · `Zirakpur`
+
+---
+
+## Repository Structure
 
 ```text
 ApplianceCare/
-├── index.html           # Semantic HTML5 landing page with Schema.org JSON-LD structured data
+├── index.html                  # Primary landing page (Semantic HTML5, CSP meta, Schema.org JSON-LD, 27 inlined brand SVGs)
+├── privacy.html                # Privacy policy page (static WhatsApp inquiry handling notice)
+├── robots.txt                  # Search crawler rules pointing to sitemap.xml
+├── sitemap.xml                 # Canonical XML sitemap for GitHub Pages URL
+├── .gitignore                  # Ignores reference archives, temp Python scripts & OS/editor artifacts
+├── README.md                   # Project documentation, live link & website snapshots
 ├── css/
-│   └── styles.css       # High-contrast, mobile-responsive CSS with zero framework dependencies
+│   └── styles.css              # Design tokens, responsive grids, cert strip, animations & reduced-motion rules
 ├── js/
-│   └── main.js          # Booking form handler, WhatsApp dynamic routing, FAQ accordions & toast alerts
-├── assets/
-│   ├── brands/          # Brand logos (LG, Samsung, Whirlpool, Bosch, IFB, Voltas, etc.)
-│   ├── favicon.svg      # Favicon with yellow theme & crossed repair tools
-│   ├── repair-emblem.svg# Precision gear & crossed repair tools emblem
-│   └── service-photo-*  # Real photographic images for each of the 9 appliance categories
-├── robots.txt           # Search engine crawler configuration for Googlebot & Bingbot
-├── sitemap.xml          # XML sitemap ready for Google Search Console indexing
-├── .gitignore           # Ignored temporary files & scrapers
-└── README.md            # Complete project documentation & deployment guide
+│   └── main.js                 # Mobile menu, FAQ accordion, phone validation, WhatsApp dispatch & toast UI
+├── docs/
+│   └── screenshots/            # Optimized WebP snapshots showcased in README.md
+│       ├── hero-desktop.webp
+│       ├── services-desktop.webp
+│       ├── certified-brands-desktop.webp
+│       └── coverage-map-desktop.webp
+└── assets/
+    ├── favicon.svg             # Brand favicon & repair emblem
+    ├── hero-bg.webp            # Preloaded hero backdrop
+    ├── cta-bg.webp             # Mid-page CTA backdrop
+    ├── ac-technician-photo.webp
+    ├── technicians-hero.webp
+    ├── handyman-graphic.webp   # Updated 8-location Tricity service area map
+    ├── service-photo-*.webp    # Optimized WebP photos across service cards
+    └── brands/                 # 27 source brand SVG wordmarks (AO Smith through Whirlpool, incl. Sony & Voltas Beko)
 ```
 
 ---
 
-## 🚀 Instant Deployment Options
+## Local Preview & Deployment
 
-This website requires **no build step, no Node.js compilation, and zero database setup**. It runs instantly on any static web host:
+### Run Locally
+No build tool, bundler, or `node_modules` installation is required. Serve the repository root over any static HTTP server:
 
-### Option 1: GitHub Pages (Free & Directly from this Repo)
-1. In your GitHub repository (`ApplianceCare`), navigate to **Settings** > **Pages**.
-2. Under **Build and deployment** > **Branch**, select `main` branch and `/ (root)`.
-3. Click **Save**.
-4. Your site will be live at: `https://patial-45.github.io/ApplianceCare/` within 60 seconds!
-5. (Optional) Under **Custom domain**, enter your domain (e.g. `appliancecare24x7.in`) and enforce HTTPS.
+```bash
+# Using Python 3 (built into Windows/macOS/Linux)
+python -m http.server 3000
+```
 
-### Option 2: Vercel (Recommended for Maximum Speed & Custom Domains)
-1. Log in to [Vercel](https://vercel.com/) with your GitHub account.
-2. Click **Add New Project** and import `ApplianceCare`.
-3. Click **Deploy** without changing any settings.
-4. Add your custom domain under **Settings** > **Domains**.
+Then open [http://localhost:3000](http://localhost:3000) in your browser.
 
-### Option 3: Netlify
-1. Log in to [Netlify](https://www.netlify.com/).
-2. Click **Add new site** > **Import an existing project from GitHub**.
-3. Choose `ApplianceCare` and click **Deploy ApplianceCare**.
-4. Add your custom domain under **Domain management**.
-
-### Option 4: Cloudflare Pages
-1. Go to [Cloudflare Dashboard](https://dash.cloudflare.com/) > **Workers & Pages**.
-2. Connect your GitHub account and select `ApplianceCare`.
-3. Framework preset: None (Static HTML).
-4. Click **Save and Deploy**.
+### Deployment & Visibility Notes (GitHub Pages)
+- **Active Deployment**: GitHub Pages publishes automatically from `main` (`/`) to **[https://patial-45.github.io/ApplianceCare/](https://patial-45.github.io/ApplianceCare/)**.
+- **Repository Visibility**: On **GitHub Free**, GitHub Pages requires the repository to remain **Public**. Switching to a **Private** repository requires either **GitHub Pro / Team / Enterprise** or deploying the static output through **Vercel**, **Netlify**, or **Cloudflare Pages** connected to a private repo.
 
 ---
 
-## 📈 Google Search & Local SEO Checklist
+## Business Contact & Disclaimer
 
-1. **Google Business Profile (GBP)**:
-   - Register your business at [google.com/business](https://www.google.com/business/).
-   - Title: `ApplianceCare 24x7 - Home Appliance Repair Chandigarh`
-   - Primary Category: `Appliance repair service`
-   - Link your deployed website URL.
-2. **Google Search Console (GSC)**:
-   - Verify ownership via DNS or HTML tag.
-   - Submit `sitemap.xml` under the **Sitemaps** section.
-   - Use **URL Inspection** and request indexing for your homepage.
-3. **Structured Data Validation**:
-   - The site includes 3 rich `JSON-LD` schemas:
-     - `LocalBusiness` / `HomeAndConstructionBusiness` (Geo-coordinates, telephone, business hours)
-     - `FAQPage` (Generates rich expandable FAQ snippets on Google search)
-     - `OfferCatalog` (Lists all repair service offerings)
+- **Service Name**: ApplianceCare 24x7
+- **Helpline & WhatsApp**: `+91 78886 99566` (`7888699566`)
+- **Service Hub**: SCO 45-46, Sector 34-A, Chandigarh 160022 (Doorstep service across Tricity)
+- **Hours**: Open 24/7 — 45–60 min doorstep response
 
----
-
-## 📞 Business Contact Details
-- **Helpline Phone**: `7888699566` (`+917888699566`)
-- **WhatsApp Support**: `7888699566` (`+917888699566`)
-- **Location**: Sector 35, Chandigarh & Tricity Region
+> **Disclaimer:** ApplianceCare 24x7 is an independent multi-brand home appliance service and repair provider. All brand names and logos remain trademarks of their respective owners and are displayed strictly for product compatibility identification.
