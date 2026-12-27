@@ -142,6 +142,19 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
+      if (e.submitter?.value === 'email') {
+        const body = [
+          'Please contact me about a repair.',
+          'Name: ' + fullName,
+          'Phone: ' + validMobile,
+          'Service: ' + serviceType,
+          'Area: ' + city,
+          'Warranty: ' + warranty
+        ].join('\r\n');
+        window.location.href = 'mailto:tricityrepairservices@gmail.com?subject=Repair%20enquiry&body=' + encodeURIComponent(body);
+        return;
+      }
+
       const waMessage =
         `*New Doorstep Appliance Repair Booking*\n\n` +
         `Customer Name: ${fullName}\n` +
