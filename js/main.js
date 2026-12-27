@@ -96,7 +96,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const formFallbackAnchor = document.getElementById('waFallbackLink');
 
   if (bookingForm) {
-    bookingForm.addEventListener('submit', (e) => {
+    bookingForm.addEventListener('submit', async (e) => {
       e.preventDefault();
 
       const nameInput = document.getElementById('custName');
@@ -142,16 +142,36 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      if (e.submitter?.value === 'email') {
-        const body = [
-          'Please contact me about a repair.',
-          'Name: ' + fullName,
-          'Phone: ' + validMobile,
-          'Service: ' + serviceType,
-          'Area: ' + city,
-          'Warranty: ' + warranty
-        ].join('\r\n');
-        window.location.href = 'mailto:tricityrepairservices@gmail.com?subject=Repair%20enquiry&body=' + encodeURIComponent(body);
+      if (e.submitter?.value !== 'whatsapp') {
+        const button = bookingForm.querySelector('[value="email"]');
+        if (button.disabled) return;
+        const status = document.getElementById('emailStatus');
+        button.disabled = true;
+        status.textContent = 'Sending your enquiry…';
+        try {
+          const response = await fetch('https://formsubmit.co/ajax/tricityrepairservices@gmail.com', {
+            method: 'POST',
+            headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              name: fullName,
+              phone: validMobile,
+              service: serviceType,
+              city,
+              warranty,
+              _subject: 'ApplianceCare booking enquiry'
+            }),
+            signal: AbortSignal.timeout(25000)
+          });
+          const result = await response.json();
+          if (!response.ok || String(result.success) !== 'true') {
+            throw new Error('Submission unconfirmed');
+          }
+          status.textContent = 'Enquiry submitted. Our team will confirm the visit by phone.';
+        } catch {
+          status.textContent = 'Submission unconfirmed. Please use WhatsApp or call 78886 99566.';
+        } finally {
+          button.disabled = false;
+        }
         return;
       }
 

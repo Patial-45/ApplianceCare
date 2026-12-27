@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
 
   <!-- Security Hardening Policies -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'self'; form-action 'self' https://api.whatsapp.com;">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://formsubmit.co; base-uri 'self'; form-action 'self' https://api.whatsapp.com;">
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
   <!-- Primary SEO Meta Tags -->
@@ -302,8 +302,9 @@
               </select>
             </div>
 
-            <button type="submit" value="email" class="btn-ref-submit">Open Email Draft</button>
-            <button type="submit" class="btn-ref-submit">
+            <p id="emailStatus" role="status"></p>
+            <button type="submit" value="email" class="btn-ref-submit">Send Enquiry by Email</button>
+            <button type="submit" value="whatsapp" class="btn-ref-submit">
               <span>Continue on WhatsApp</span>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </button>
@@ -319,7 +320,7 @@
               <span>Local Technicians • Genuine Parts • Pay After Service</span>
             </div>
             <p class="form-privacy-note">
-              Send the draft in your email app or WhatsApp to complete your request. Read our <a href="privacy.html">Privacy Policy</a>.
+              Email enquiries go to our team via FormSubmit. Read our <a href="privacy.html">Privacy Policy</a>.
             </p>
           </form>
         </div>
